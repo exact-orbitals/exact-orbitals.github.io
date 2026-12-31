@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://exact-orbitals.github.io/sitemap.xml
